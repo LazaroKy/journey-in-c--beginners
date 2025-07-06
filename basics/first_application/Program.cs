@@ -36,3 +36,5 @@ Console.WriteLine(starDistanceDouble);
 double missionDurationDouble = 7.5;
 int missionDurationInt = (int)missionDurationDouble; // Data loss after the decimal point
 Console.WriteLine(missionDurationInt); 
+
+Console.WriteLine(missionDurationDouble.ToString("F2"));
