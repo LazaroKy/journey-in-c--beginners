@@ -10,11 +10,21 @@
 int[] starDistances = new int[5];
 
 // TODO: Fill the array with the values 10, 20, 30, 40, and 50
-starDistances[0] = 10;
-starDistances[1] = 20;
-starDistances[2] = 30;
-starDistances[3] = 40;
-starDistances[3+1] = 50;
+// starDistances[0] = 10;
+// starDistances[1] = 20;
+// starDistances[2] = 30;
+// starDistances[3] = 40;
+// starDistances[3+1] = 50;
 
-// Printing the last item in the array
-Console.WriteLine(starDistances[4]);  
+// // Printing the last item in the array
+// Console.WriteLine(starDistances[4]);  
+
+//Multidimensional Array 
+
+// Define a 2x2 multidimensional array with coordinates
+int[,] starCoordinates = new int[2, 2] { { 1, 2 }, { 3, 4 } };
+// 1 2
+// 3 4
+// Print the coordinates of the first star
+Console.WriteLine(starCoordinates[0,0]);
+Console.WriteLine(starCoordinates[0,1]);
