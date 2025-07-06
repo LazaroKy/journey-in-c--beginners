@@ -1,6 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Greetings from Planet Earth!");
-
+//Declaring variable
 string name = "Lázaro";
 int age = 900;
 double rate = 5.0;
@@ -8,7 +8,7 @@ bool isTall = true;
 char gender ='M';
 var eatALot = true;
 
-Console.WriteLine(+name);
+Console.WriteLine(name);
 Console.WriteLine(age);
 Console.WriteLine(rate);
 Console.WriteLine(isTall);
@@ -23,4 +23,16 @@ Console.WriteLine(eatALot);
 Console.WriteLine("Name: "+ name +", age: "+age);
 
 //Interpolation
-Console.WriteLine($"Rate: {rate}, is tall: {isTall}, gender: {gender}")
+Console.WriteLine($"Rate: {rate}, is tall: {isTall}, gender: {gender}");
+
+
+//Type conversions
+// Implicit type conversion from int to double
+int starCountInt = 10;  
+double starDistanceDouble = starCountInt; // No data loss
+Console.WriteLine(starDistanceDouble); 
+
+// Explicit type conversion from double to int using casting
+double missionDurationDouble = 7.5;
+int missionDurationInt = (int)missionDurationDouble; // Data loss after the decimal point
+Console.WriteLine(missionDurationInt); 
