@@ -39,3 +39,17 @@
 
 //Format precision of double values
 //Console.WriteLine(missionDurationDouble.ToString("F2"));
+
+// Performing basic mathematical operations
+int fuelSum = 10 + 4; // Addition
+int fuelDiff = 10 - 4; // Subtraction
+int astroSnacks = 10 * 4; // Multiplication
+double journeySplit = 10.0 / 4; // Division
+double journeyRemainder = 10 % 4; // Remainder of Division (Modulus)
+
+// Printing the results
+Console.WriteLine(fuelSum);
+Console.WriteLine(fuelDiff);
+Console.WriteLine(astroSnacks);
+Console.WriteLine(journeySplit);
+Console.WriteLine(journeyRemainder);
