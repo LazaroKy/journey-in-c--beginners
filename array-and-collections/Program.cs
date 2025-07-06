@@ -22,9 +22,17 @@ int[] starDistances = new int[5];
 //Multidimensional Array 
 
 // Define a 2x2 multidimensional array with coordinates
-int[,] starCoordinates = new int[2, 2] { { 1, 2 }, { 3, 4 } };
-// 1 2
-// 3 4
-// Print the coordinates of the first star
-Console.WriteLine(starCoordinates[0,0]);
-Console.WriteLine(starCoordinates[0,1]);
+// int[,] starCoordinates = new int[2, 2] { { 1, 2 }, { 3, 4 } };
+// // 1 2
+// // 3 4
+// // Print the coordinates of the first star
+// Console.WriteLine(starCoordinates[0,0]);
+// Console.WriteLine(starCoordinates[0,1]);
+
+// TODO: Change the array to 3x3 and initialize with star coordinates
+int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
+
+// TODO: Print the 3 coordinates of the last star
+Console.WriteLine(starCoordinates[2,0]);
+Console.WriteLine(starCoordinates[2,1]);
+Console.WriteLine(starCoordinates[2,2]);
