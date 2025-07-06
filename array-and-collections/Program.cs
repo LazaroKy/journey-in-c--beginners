@@ -1,7 +1,20 @@
 ﻿// Define an array with 5 star distances
-int[] starDistances = new int[5] { 10, 20, 30, 40, 50 };
+//int[] starDistances = new int[5] { 10, 20, 30, 40, 50 };
 //5 Elements, 4 index
 
 // Print the first star distance
-Console.WriteLine(starDistances[0]);
-Console.WriteLine(starDistances[3]);
+//Console.WriteLine(starDistances[0]);
+//Console.WriteLine(starDistances[3]);
+
+//Modify the declaration to create an empty array with a length of 5
+int[] starDistances = new int[5];
+
+// TODO: Fill the array with the values 10, 20, 30, 40, and 50
+starDistances[0] = 10;
+starDistances[1] = 20;
+starDistances[2] = 30;
+starDistances[3] = 40;
+starDistances[3+1] = 50;
+
+// Printing the last item in the array
+Console.WriteLine(starDistances[4]);  
