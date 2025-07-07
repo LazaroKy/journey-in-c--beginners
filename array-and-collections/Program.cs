@@ -32,11 +32,28 @@ int[] starDistances = new int[5];
 // TODO: Change the array to 3x3 and initialize with star coordinates
 int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
 
-// TODO: Print the 3 coordinates of the last star
-Console.WriteLine(starCoordinates[2,0]);
-Console.WriteLine(starCoordinates[2,1]);
-Console.WriteLine(starCoordinates[2,2]);
+// // TODO: Print the 3 coordinates of the last star
+// Console.WriteLine(starCoordinates[2,0]);
+// Console.WriteLine(starCoordinates[2,1]);
+// Console.WriteLine(starCoordinates[2,2]);
 
-//Change element of a multidimensional array
-starCoordinates[1,1] = 40;
-Console.WriteLine(starCoordinates[1,1]);
+// //Change element of a multidimensional array
+// starCoordinates[1,1] = 40;
+// Console.WriteLine(starCoordinates[1,1]);
+
+// Define a list with initial items
+List<string> spaceCargo = new List<string> { "Oxygen", "Fuel", "Food" };
+
+// Add an item to the list
+spaceCargo.Add("Water");
+
+// Print the added item
+Console.WriteLine(spaceCargo[3]);
+
+// Remove an item from the list
+spaceCargo.Remove("Fuel");
+
+// Print the remaining items
+Console.WriteLine(spaceCargo[0]);
+Console.WriteLine(spaceCargo[1]);
+Console.WriteLine(spaceCargo[2]);
