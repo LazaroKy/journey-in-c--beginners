@@ -41,19 +41,27 @@ int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
 // starCoordinates[1,1] = 40;
 // Console.WriteLine(starCoordinates[1,1]);
 
-// Define a list with initial items
-List<string> spaceCargo = new List<string> { "Oxygen", "Fuel", "Food" };
+// // Define a list with initial items
+// List<string> spaceCargo = new List<string> { "Oxygen", "Fuel", "Food" };
 
-// Add an item to the list
-spaceCargo.Add("Water");
+// // Add an item to the list
+// spaceCargo.Add("Water");
 
-// Print the added item
-Console.WriteLine(spaceCargo[3]);
+// Console.WriteLine(spaceCargo[3]);
 
-// Remove an item from the list
-spaceCargo.Remove("Fuel");
+// spaceCargo.Remove("Fuel");
 
-// Print the remaining items
-Console.WriteLine(spaceCargo[0]);
-Console.WriteLine(spaceCargo[1]);
-Console.WriteLine(spaceCargo[2]);
+// Console.WriteLine(spaceCargo[0]);
+// Console.WriteLine(spaceCargo[1]);
+// Console.WriteLine(spaceCargo[2]);
+
+// Define a HashSet with 3 initial items
+HashSet<string> discoveredPlanets = new HashSet<string> { "Mercury", "Venus", "Earth" };
+// Try to add a duplicated item 
+discoveredPlanets.Add("Venus");  
+
+// Check if the item exists
+Console.WriteLine("Is planet in set: " +  discoveredPlanets.Contains("Venus")); 
+// Output: True
+// Count items in the HashSet
+Console.WriteLine("Number of planets: " + discoveredPlanets.Count); 
