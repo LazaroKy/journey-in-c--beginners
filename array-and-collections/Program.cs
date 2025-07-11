@@ -7,7 +7,7 @@
 //Console.WriteLine(starDistances[3]);
 
 //Modify the declaration to create an empty array with a length of 5
-int[] starDistances = new int[5];
+// int[] starDistances = new int[5];
 
 // TODO: Fill the array with the values 10, 20, 30, 40, and 50
 // starDistances[0] = 10;
@@ -30,7 +30,7 @@ int[] starDistances = new int[5];
 // Console.WriteLine(starCoordinates[0,1]);
 
 // TODO: Change the array to 3x3 and initialize with star coordinates
-int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
+// int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
 
 // // TODO: Print the 3 coordinates of the last star
 // Console.WriteLine(starCoordinates[2,0]);
@@ -56,12 +56,23 @@ int[,] starCoordinates = new int[3,3] { { 1, 2 ,3 }, { 4, 5, 6 }, {7, 8, 9} };
 // Console.WriteLine(spaceCargo[2]);
 
 // Define a HashSet with 3 initial items
-HashSet<string> discoveredPlanets = new HashSet<string> { "Mercury", "Venus", "Earth" };
-// Try to add a duplicated item 
-discoveredPlanets.Add("Venus");  
+// HashSet<string> discoveredPlanets = new HashSet<string> { "Mercury", "Venus", "Earth" };
+// // Try to add a duplicated item 
+// discoveredPlanets.Add("Venus");  
 
-// Check if the item exists
-Console.WriteLine("Is planet in set: " +  discoveredPlanets.Contains("Venus")); 
-// Output: True
-// Count items in the HashSet
-Console.WriteLine("Number of planets: " + discoveredPlanets.Count); 
+// // Check if the item exists
+// Console.WriteLine("Is planet in set: " +  discoveredPlanets.Contains("Venus")); 
+// // Output: True
+// // Count items in the HashSet
+// Console.WriteLine("Number of planets: " + discoveredPlanets.Count); 
+
+
+//Dictionaries
+
+// Define a dictionary with initial key-value pairs -|Map
+Dictionary<string, int> planetMoons = new Dictionary<string, int>
+{
+    { "Earth", 1 },
+    { "Mars", 2 },
+    { "Jupiter", 79 }
+};
