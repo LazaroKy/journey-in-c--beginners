@@ -18,7 +18,7 @@
 
 //If-else condition
 
-int starCount = 10;
+// int starCount = 10;
 // if (starCount > 5)
 // {
 //     Console.WriteLine("More than 5 stars on radar."); // Condition true
@@ -27,15 +27,31 @@ int starCount = 10;
 // {
 //     Console.WriteLine("5 or fewer stars on radar."); // Condition false
 // }
-if (starCount >= 5)
+// if (starCount >= 5)
+// {
+//     Console.WriteLine("More than 5 stars on radar.");
+// }
+// else if (starCount == 0)
+// {
+//     Console.WriteLine("No stars on radar.");
+// }
+// else
+// {
+//      Console.WriteLine("5 or fewer stars on radar.");
+// }
+
+//Switch case
+string missionPhase = "A";
+// Check the mission phase
+switch (missionPhase)
 {
-    Console.WriteLine("More than 5 stars on radar.");
-}
-else if (starCount == 0)
-{
-    Console.WriteLine("No stars on radar.");
-}
-else
-{
-     Console.WriteLine("5 or fewer stars on radar.");
+    case "A":
+        Console.WriteLine("Exploration Phase: Gathering data.");
+        break;
+    case "B":
+        Console.WriteLine("Analysis Phase: Processing data.");
+        break;
+    default:
+        Console.WriteLine("Unknown mission phase.");
+        break;
 }
