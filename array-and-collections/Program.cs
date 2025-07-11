@@ -70,16 +70,16 @@
 //Dictionaries
 
 // Define a dictionary with initial key-value pairs -|Map
-Dictionary<string, int> planetMoons = new Dictionary<string, int>
-{
-    { "Earth", 1 },
-    { "Mars", 2 },
-    { "Jupiter", 79 }
-};
-planetMoons.Add("Saturn", 83);
+// Dictionary<string, int> planetMoons = new Dictionary<string, int>
+// {
+//     { "Earth", 1 },
+//     { "Mars", 2 },
+//     { "Jupiter", 79 }
+// };
+// planetMoons.Add("Saturn", 83);
 
-Console.WriteLine($"Saturn has {planetMoons["Saturn"]} moons.");
+// Console.WriteLine($"Saturn has {planetMoons["Saturn"]} moons.");
 
-planetMoons.Remove("Mars");
+// planetMoons.Remove("Mars");
 
-Console.WriteLine($"Is Mars still in the dictionary? {planetMoons.ContainsKey("Mars")}");
+// Console.WriteLine($"Is Mars still in the dictionary? {planetMoons.ContainsKey("Mars")}");
