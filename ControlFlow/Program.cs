@@ -19,11 +19,23 @@
 //If-else condition
 
 int starCount = 10;
-if (starCount > 5)
+// if (starCount > 5)
+// {
+//     Console.WriteLine("More than 5 stars on radar."); // Condition true
+// }
+// else
+// {
+//     Console.WriteLine("5 or fewer stars on radar."); // Condition false
+// }
+if (starCount >= 5)
 {
-    Console.WriteLine("More than 5 stars on radar."); // Condition true
+    Console.WriteLine("More than 5 stars on radar.");
+}
+else if (starCount == 0)
+{
+    Console.WriteLine("No stars on radar.");
 }
 else
 {
-    Console.WriteLine("5 or fewer stars on radar."); // Condition false
+     Console.WriteLine("5 or fewer stars on radar.");
 }
