@@ -1,22 +1,29 @@
 ﻿// Learn to make decisions in your C# programs by mastering if, else if, switch, and ternary operator concepts.
 
-int a = 10;
-int b = 20;
+// int a = 10;
+// int b = 20;
 
-// Equality operator
-Console.WriteLine("a == b: " + (a == b)); // False
+// // Equality operator
+// Console.WriteLine("a == b: " + (a == b)); // False
+// // Inequality operator
+// Console.WriteLine("a != b: " + (a != b)); // True
+// // Greater than operator
+// Console.WriteLine("a > b: " + (a > b)); // False
+// // Less than operator
+// Console.WriteLine("a < b: " + (a < b)); // True
+// // Greater than or equal to operator
+// Console.WriteLine("a >= b: " + (a >= b)); // False
+// // Less than or equal to operator
+// Console.WriteLine("a <= b: " + (a <= b)); // True
 
-// Inequality operator
-Console.WriteLine("a != b: " + (a != b)); // True
+//If-else condition
 
-// Greater than operator
-Console.WriteLine("a > b: " + (a > b)); // False
-
-// Less than operator
-Console.WriteLine("a < b: " + (a < b)); // True
-
-// Greater than or equal to operator
-Console.WriteLine("a >= b: " + (a >= b)); // False
-
-// Less than or equal to operator
-Console.WriteLine("a <= b: " + (a <= b)); // True
+int starCount = 10;
+if (starCount > 5)
+{
+    Console.WriteLine("More than 5 stars on radar."); // Condition true
+}
+else
+{
+    Console.WriteLine("5 or fewer stars on radar."); // Condition false
+}
