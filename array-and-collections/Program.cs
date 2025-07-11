@@ -76,3 +76,10 @@ Dictionary<string, int> planetMoons = new Dictionary<string, int>
     { "Mars", 2 },
     { "Jupiter", 79 }
 };
+planetMoons.Add("Saturn", 83);
+
+Console.WriteLine($"Saturn has {planetMoons["Saturn"]} moons.");
+
+planetMoons.Remove("Mars");
+
+Console.WriteLine($"Is Mars still in the dictionary? {planetMoons.ContainsKey("Mars")}");
