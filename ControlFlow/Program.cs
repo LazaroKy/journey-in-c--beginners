@@ -41,17 +41,24 @@
 // }
 
 //Switch case
-string missionPhase = "A";
-// Check the mission phase
-switch (missionPhase)
-{
-    case "A":
-        Console.WriteLine("Exploration Phase: Gathering data.");
-        break;
-    case "B":
-        Console.WriteLine("Analysis Phase: Processing data.");
-        break;
-    default:
-        Console.WriteLine("Unknown mission phase.");
-        break;
-}
+// string missionPhase = "A";
+// // Check the mission phase
+// switch (missionPhase)
+// {
+//     case "A":
+//         Console.WriteLine("Exploration Phase: Gathering data.");
+//         break;
+//     case "B":
+//         Console.WriteLine("Analysis Phase: Processing data.");
+//         break;
+//     default:
+//         Console.WriteLine("Unknown mission phase.");
+//         break;
+// }
+
+//The ternary operator
+int fuelLevel = 30;
+// TODO: Use the ternary operator to determine if fuel level is above 25
+string fuelStatus = (fuelLevel >25) ? "Fuel level sufficient" : "Needs refueling";
+
+Console.WriteLine(fuelStatus); // Output based on condition
