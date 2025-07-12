@@ -13,12 +13,19 @@ Console.WriteLine("Loop Structures");
 
 //Do-while loops
 
-int missionStep = 6;
+// int missionStep = 6;
+// do // (execute at least once)
+// {
+//     Console.WriteLine("Step " + missionStep + " completed");
+//     missionStep++;
+// }
+// while (missionStep <= 1);
 
-do
+//For loop
+
+int countList = 9;
+for (int navPoint = 1; navPoint <= countList; navPoint++) //initialization, condition and increment/decrement)
 {
-    Console.WriteLine("Step " + missionStep + " completed");
-    missionStep++;
-}
-while (missionStep <= 1);
- 
+    // Print the current navigation point
+    Console.WriteLine("Navigating to point " + navPoint);
+} //the last is nine
