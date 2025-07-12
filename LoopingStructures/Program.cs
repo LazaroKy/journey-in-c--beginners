@@ -1,4 +1,6 @@
 ﻿
+using System.Text.Encodings.Web;
+
 Console.WriteLine("Loop Structures");
 
 //while loops
@@ -41,10 +43,27 @@ Console.WriteLine("Loop Structures");
 
 //Foreach loop
 
-List<int> planetDistances = new List<int>() { 10, 20, 30, 40, 50 };
+// List<int> planetDistances = new List<int>() { 10, 20, 30, 40, 50 };
 
-// to iterate collection
-foreach (int distance in planetDistances)
+// // to iterate collection
+// foreach (int distance in planetDistances)
+// {
+//     Console.WriteLine("Approaching planet at a distance of " + distance);
+// }
+
+
+//Mananaging loop control with continue and break statements
+// For loop to check points
+for (int checkPoint = 1; checkPoint <= 5; checkPoint++)
 {
-    Console.WriteLine("Approaching planet at a distance of " + distance);
+    if (checkPoint == 3)// Skip when checkPoint is 3
+    {
+        continue;
+    }
+    Console.WriteLine("Checking point " + checkPoint);
+
+    if (checkPoint == 4)// Exit loop when checkPoint is 4
+    {
+        break;
+    }
 }
