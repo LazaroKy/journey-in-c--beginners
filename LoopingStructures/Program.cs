@@ -30,11 +30,21 @@ Console.WriteLine("Loop Structures");
 //     Console.WriteLine("Navigating to point " + navPoint);
 // } //the last is nine
 
-List<int> navPoints = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+// List<int> navPoints = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+// // TODO: Modify the loop to increment by 2 instead of 1
+// for (int i = 0; i < navPoints.Count; i++)
+// {
+//     Console.WriteLine("Navigating to point " + navPoints[i]);
+//     i++;
+// } //the last also is nine 
 
-// TODO: Modify the loop to increment by 2 instead of 1
-for (int i = 0; i < navPoints.Count; i++)
+
+//Foreach loop
+
+List<int> planetDistances = new List<int>() { 10, 20, 30, 40, 50 };
+
+// to iterate collection
+foreach (int distance in planetDistances)
 {
-    Console.WriteLine("Navigating to point " + navPoints[i]);
-    i++;   
-} //the last also is nine
+    Console.WriteLine("Approaching planet at a distance of " + distance);
+}
