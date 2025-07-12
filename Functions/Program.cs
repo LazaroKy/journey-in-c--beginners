@@ -3,22 +3,29 @@ Console.WriteLine("Functions in C#");
 //parameters, setting parameters as optional, passing arguments
 
 //Defining a function 
-string MissionStatus()
+// string MissionStatus()
+// {
+//     return "All systems go";
+// }
+// //returnType functionName(args){.. return type;}
+
+// //call functions and assign the result to a variable
+// string status = MissionStatus();
+// Console.WriteLine(status);
+
+// //Function can have not return value
+// void PrintHelloWorld()
+// {
+//     Console.WriteLine("Hello, World!");
+// }
+// PrintHelloWorld();
+
+
+//Function parameters
+
+void SenderMessage(string message)
 {
-    return "All systems go";
+    Console.WriteLine("Message: " + message);
 }
+SenderMessage("Hi, good moorning");
 
-//returnType functionName(args){.. return type;}
-
-//call functions and assign the result to a variable
-string status = MissionStatus();
-
-Console.WriteLine(status);
-
-//Function can have not return value
-void PrintHelloWorld()
-{
-    Console.WriteLine("Hello, World!");
-}
-
-PrintHelloWorld(); 
