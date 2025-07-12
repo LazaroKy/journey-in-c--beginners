@@ -22,10 +22,19 @@ Console.WriteLine("Functions in C#");
 
 
 //Function parameters
+// void SenderMessage(string message)
+// {
+//     Console.WriteLine("Message: " + message);
+// }
+// SenderMessage("Hi, good moorning");
 
-void SenderMessage(string message)
+
+//Named parameters
+
+void Navigate(string destination, int speed)
 {
-    Console.WriteLine("Message: " + message);
+    Console.WriteLine("Navigating to " + destination + " at speed " + speed);
 }
-SenderMessage("Hi, good moorning");
 
+// Call the Navigate function with named arguments `destination: "Mars"` and `speed: 10`
+Navigate(destination:"Mars", speed: 10);
