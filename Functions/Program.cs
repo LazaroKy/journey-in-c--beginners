@@ -1,3 +1,16 @@
 ﻿
 Console.WriteLine("Functions in C#");
 //parameters, setting parameters as optional, passing arguments
+
+//Defining a function 
+string MissionStatus()
+{
+    return "All systems go";
+}
+
+//returnType functionName(args){.. return type;}
+
+//call functions and assign the result to a variable
+string status = MissionStatus();
+
+Console.WriteLine(status);
