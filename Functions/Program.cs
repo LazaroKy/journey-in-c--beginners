@@ -31,10 +31,22 @@ Console.WriteLine("Functions in C#");
 
 //Named parameters
 
-void Navigate(string destination, int speed)
+// void Navigate(string destination, int speed)
+// {
+//     Console.WriteLine("Navigating to " + destination + " at speed " + speed);
+// }
+// // Call the Navigate function with named arguments `destination: "Mars"` and `speed: 10`
+// Navigate(destination: "Mars", speed: 10);
+
+
+//Optional Parameters 
+
+// Define a function with an optional parameter
+void ReportStatus(string status, string level = "Normal") //level
 {
-    Console.WriteLine("Navigating to " + destination + " at speed " + speed);
+    Console.WriteLine($"[{level}] {status}");
 }
 
-// Call the Navigate function with named arguments `destination: "Mars"` and `speed: 10`
-Navigate(destination:"Mars", speed: 10);
+// Example usage of ReportStatus function
+ReportStatus("Engines are operational");
+ReportStatus("Oxygen level is low", "Alert");
