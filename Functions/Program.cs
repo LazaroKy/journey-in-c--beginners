@@ -14,3 +14,11 @@ string MissionStatus()
 string status = MissionStatus();
 
 Console.WriteLine(status);
+
+//Function can have not return value
+void PrintHelloWorld()
+{
+    Console.WriteLine("Hello, World!");
+}
+
+PrintHelloWorld(); 
