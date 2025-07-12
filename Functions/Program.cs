@@ -42,11 +42,35 @@ Console.WriteLine("Functions in C#");
 //Optional Parameters 
 
 // Define a function with an optional parameter
-void ReportStatus(string status, string level = "Normal") //level
+// void ReportStatus(string status, string level = "Normal") //level
+// {
+//     Console.WriteLine($"[{level}] {status}");
+// }
+// // Example usage of ReportStatus function
+// ReportStatus("Engines are operational");
+// ReportStatus("Oxygen level is low", "Alert");
+
+
+//Passing Arguments by Value and Reference
+
+// passed by value
+void RefuelByValue(int fuelLevel)
 {
-    Console.WriteLine($"[{level}] {status}");
+    fuelLevel += 10;
 }
 
-// Example usage of ReportStatus function
-ReportStatus("Engines are operational");
-ReportStatus("Oxygen level is low", "Alert");
+// passed by reference
+void RefuelByReference(ref int fuelLevel)
+{
+    fuelLevel += 10;
+}
+
+int spacecraftFuel = 50;
+
+// Passing the fuel level by value (original value remains unchanged)
+RefuelByValue(spacecraftFuel);
+Console.WriteLine($"Fuel level (value): {spacecraftFuel}"); // 50
+
+// Passing the fuel level by reference (original value is modified)
+RefuelByReference(ref spacecraftFuel);
+Console.WriteLine($"Fuel level (ref): {spacecraftFuel}"); // 60 
