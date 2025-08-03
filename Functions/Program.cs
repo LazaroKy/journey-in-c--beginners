@@ -54,23 +54,28 @@ Console.WriteLine("Functions in C#");
 //Passing Arguments by Value and Reference
 
 // passed by value
-void RefuelByValue(int fuelLevel)
-{
-    fuelLevel += 10;
-}
+// void RefuelByValue(int fuelLevel)
+// {
+//     fuelLevel += 10;
+// }
 
-// passed by reference
-void RefuelByReference(ref int fuelLevel)
-{
-    fuelLevel += 10;
-}
+// // passed by reference
+// void RefuelByReference(ref int fuelLevel)
+// {
+//     fuelLevel += 10;
+// }
 
-int spacecraftFuel = 50;
+// int spacecraftFuel = 50;
 
-// Passing the fuel level by value (original value remains unchanged)
-RefuelByValue(spacecraftFuel);
-Console.WriteLine($"Fuel level (value): {spacecraftFuel}"); // 50
+// // Passing the fuel level by value (original value remains unchanged)
+// RefuelByValue(spacecraftFuel);
+// Console.WriteLine($"Fuel level (value): {spacecraftFuel}"); // 50
 
-// Passing the fuel level by reference (original value is modified)
-RefuelByReference(ref spacecraftFuel);
-Console.WriteLine($"Fuel level (ref): {spacecraftFuel}"); // 60 
+// // Passing the fuel level by reference (original value is modified)
+// RefuelByReference(ref spacecraftFuel);
+// Console.WriteLine($"Fuel level (ref): {spacecraftFuel}"); // 60 
+
+// TODO: Define an inline function to return "Ready for liftoff!"
+string LaunchStatus()=> "Ready for liftoff!";
+// TODO: Call the inline function and print the result
+Console.WriteLine(LaunchStatus());
